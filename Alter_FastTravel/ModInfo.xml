@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<xml>
+	<Name value="FastTravel" />
+	<DisplayName value="FastTravel" />
+	<Description value="Players can fast travel by choosing options in the dialog while within the trader’s area." />
+	<Author value="Alter" />
+	<Version value="2.0" />
+	<Website value="" />
+	<SkipWithAntiCheat value="true" />
+</xml>

@@ -1,0 +1,10 @@
+﻿<configs>
+	<append xpath="/blocks/block[@name='radioHam']">
+		<property name="Class" value="FastTravelRadio, FastTravel"/>
+		<property name="DialogID" value="npcFastTravel" />
+		<property name="TravelCost" value="250" />
+	</append>
+	<append xpath="/blocks/block[@name='helipad']">
+		<property name="IndexName" value="Helipad" />
+	</append>
+</configs>

@@ -1,0 +1,4 @@
+Key,English
+npcFastTravel,Helicopter Pilot
+npcTeleportRadio_statement_start,"Hello friend, for {cvar($FastTravelCost)} dukes I will take you to any trader you've already visited."
+npcTeleportRadio_NotEnoughMoney,"You do not have enough money."

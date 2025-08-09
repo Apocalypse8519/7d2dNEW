@@ -1,0 +1,14 @@
+<configs>
+	<append xpath="/Sounds">
+		<SoundDataNode name="player_helicopter">
+			<AudioSource name="Sounds/AudioSource_WeaponFire"/>
+			<Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5"/>
+			<AudioClip ClipName="#@modfolder:Resources/trader.unity3d?helicopter"/>
+			<LocalCrouchVolumeScale value="0.5"/>
+			<CrouchNoiseScale value="0.5"/>
+			<NoiseScale value="1"/>
+			<MaxVoices value="10"/>
+			<MaxRepeatRate value="0.01"/>
+		</SoundDataNode>
+	</append>
+</configs>
